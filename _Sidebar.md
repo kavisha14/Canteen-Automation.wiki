@@ -1,3 +1,8 @@
 ### **Wiki**
 
 * [Home](https://github.com/kavisha14/Canteen-Automation/wiki)
+
+### **Canteen Automation**
+
+* [Project Description](https://github.com/kavisha14/Canteen-Automation/wiki/Project-Description)
+
